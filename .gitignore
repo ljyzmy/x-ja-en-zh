@@ -1,0 +1,5 @@
+.cursor/
+src/backup-*/
+*.log
+.DS_Store
+Thumbs.db

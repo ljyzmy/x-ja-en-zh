@@ -1,0 +1,58 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  width: 280px;
+  padding: 16px 16px 14px;
+  box-sizing: border-box;
+  font: 14px/1.45 "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #0f1419;
+  background: #fff;
+}
+
+h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.desc {
+  margin: 6px 0 14px;
+  color: #536471;
+  font-size: 13px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid #eff3f4;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.row input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #1d9bf0;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: #f7f9f9;
+    background: #15202b;
+  }
+
+  .desc {
+    color: #8b98a5;
+  }
+
+  .row {
+    border-color: #38444d;
+  }
+}
